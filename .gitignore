@@ -1,0 +1,8 @@
+# Only the website and the preview-server config are tracked.
+# Everything else in this folder (the original design mock, notes, local tool settings) stays local.
+/*
+!/.gitignore
+!/site/
+!/.claude/
+/.claude/*
+!/.claude/launch.json
